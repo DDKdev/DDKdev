@@ -1,11 +1,9 @@
-## Olá eu sou o Daniel 👋
-## Hi, I'm Daniel 👋
+## Olá eu sou o Daniel Dias 👋
+## Hi, I'm Daniel Dias 👋
 
-- 🌱 Estou aprendendo POWER BI e PYTHON
-- 🌱 I’m currently learning Power BI and Python
-- 👀 Meu próximo passo é criar proejtos pessoais usando tudo que aprendi
-- 👀 My next steps are to create personal projects using everything I have learned
+- 🌱 Atualmente estou participando de um bootcampo na plataforma DIO.web bootcamp-Squadio - Python Data Analytics
 
+## Linguagens e tecnologias
 <div style="display: inline_block"><br>
 <img align="center" alt="Daniel-PowerBI" height="30" width="40" src="https://img.icons8.com/?size=100&id=qYfwpsRXEcpc&format=png&color=000000" />
   <img align="center" alt="Daniel-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
@@ -17,6 +15,8 @@
   <img align="center" alt="Daniel-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
   <img align="center" alt="Daniel-MySql" height="30" width="40"src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" />
   <img align="center" alt="Daniel-SqlServer" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original-wordmark.svg" />
+  <img align="center" alt="Daniel-SqlServer" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" />
+  <img align="center" alt="Daniel-flask" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original-wordmark.svg" />
 
 </div>          
           
@@ -30,4 +30,5 @@
 </div>
 
 
-  [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra)](https://github.com/anuraghazra/github-readme-stats)
+  [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ddkdev)](https://github.com/ddkdev/github-readme-stats)
+
