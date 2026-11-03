@@ -1,7 +1,7 @@
 ## Olá eu sou o Daniel Dias 👋
 ## Hi, I'm Daniel Dias 👋
 
-- 🌱 Atualmente estou participando de um bootcampo na plataforma DIO.web bootcamp-Squadio - Python Data Analytics
+- 🌱Atualmente focado em melhorar minha capacidade analítica em diferentes segmetnos do mercado- Python Data Analytics
 
 ## Linguagens e tecnologias
 <div style="display: inline_block"><br>
