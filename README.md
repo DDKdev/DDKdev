@@ -1,5 +1,5 @@
 ## Olá eu sou o Daniel Dias 👋
-## Hi, I'm Daniel Dias 👋
+## Hi, I'm Daniel Dias 👋.
 
 - 🌱Atualmente focado em melhorar minha capacidade analítica em diferentes segmetnos do mercado- Python Data Analytics
 
